@@ -1,0 +1,3 @@
+# Auto-request @wreckingadm on all automated/bot PRs (replaces auto-assign.yml)
+*                   @wreckingadm
+/.github/workflows/ @wreckingadm
